@@ -1,4 +1,4 @@
 Report & web app for course ITC3441A1 Web Science  
 DEREE, The American College of Greece  
-Instructor: Pr. Dimitris Vogiatzis  
+Instructor: Pr. Dimitrios Vogiatzis
 Spring Semester 2015  
