@@ -1,1 +1,1 @@
-Welcome to the web-science wiki!
+![Project Logo](img/logo.png)
